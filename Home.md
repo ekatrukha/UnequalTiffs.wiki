@@ -24,6 +24,16 @@ Creates a virtual cached montage image with a specified number of rows and colum
 Creates a virtual concatenated hyperstack image from a set of tif files stored on a disk, concatenating them along a specified axis.
 ### UT Explore BDV
 
-In case 
+If tif files are 3D, the plugin creates a 3D montage volume and loads it to BDV.  
+The whole montage volume can be rotated using a regular BDV mouse navigation means.   
+Individual volumes can be rotated by pressing and holding **`D`** button on the keyboard and moving the mouse.  
+Shortcut **`1`** centers montage volume in the center of the viewer along the global XY plane.  
+Shortcut **`2`** aligns all individual volumes to XY plane of the montage volume.  
+Shortcut **`3`** aligns all individual volumes to XZ plane (of the montage volume).  
+Shortcut **`4`** aligns all individual volumes to YZ plane (of the montage volume).  
+See the movie below for the illustration.   
 
-### UT Explore BVV
+### UT Explore BVV 
+
+Same as above function for 3D volumes, only using BVV (BigVolumeViewer).   
+![UT_ExploreBVV-2024-04-21_13 09 15](https://github.com/ekatrukha/UnequalTiffs/assets/779131/60ff370a-7ab5-4ae1-a8c6-c1ec0763fa44)
