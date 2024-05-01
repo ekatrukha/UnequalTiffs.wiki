@@ -1,6 +1,6 @@
 **Welcome to the UnequalTiffs wiki!**
 
-This is open-source [FIJI](https://fiji.sc/) plugin for concatenating, making montages, or exploring in [BDV](https://imagej.net/plugins/bdv/)/[BVV](https://github.com/UU-cellbiology/bvv-playground)  
+This is [FIJI](https://fiji.sc/) plugin for concatenating, making montages, or exploring in [BDV](https://imagej.net/plugins/bdv/)/[BVV](https://github.com/UU-cellbiology/bvv-playground)  
 [.tif](https://en.wikipedia.org/wiki/TIFF) images of different sizes, but with the same number of dimensions.
 
 The plugin uses caching to access tif files, so it is possible to work  
