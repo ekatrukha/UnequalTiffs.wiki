@@ -50,5 +50,9 @@ See the movie below for the illustration.
 
 ### UT Explore BVV 
 
-Same as above function for 3D volumes, only using BVV (BigVolumeViewer).   
-![UT_ExploreBVV-2024-04-21_13 09 15](https://github.com/ekatrukha/UnequalTiffs/assets/779131/60ff370a-7ab5-4ae1-a8c6-c1ec0763fa44)
+Same as above function for 3D volumes, only using BVV (BigVolumeViewer).  
+At the moment, due to some missing functionality, the current version of BVV  
+does not allow to add more than 4-5 volumes/tiffs.  
+It should be fixed relatively soon.   
+![UT_small](https://github.com/ekatrukha/UnequalTiffs/assets/779131/da21ea66-85ed-4886-96b6-703058b8d8e9)
+
