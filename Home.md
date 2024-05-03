@@ -1,7 +1,9 @@
 **Welcome to the UnequalTiffs wiki!**
 
-<img src="https://katpyxa.info/software/UnequalTiffs_logo.png" align="right" style="padding:100px"/>This is [FIJI](https://fiji.sc/) plugin for concatenating, making montages, or exploring in [BDV](https://imagej.net/plugins/bdv/)/[BVV](https://github.com/UU-cellbiology/bvv-playground)  
-[.tif](https://en.wikipedia.org/wiki/TIFF) images of different sizes, but with the same number of dimensions.
+
+This is [FIJI](https://fiji.sc/) plugin for working with a set of [.tif](https://en.wikipedia.org/wiki/TIFF) images of different sizes, but with the same number of dimensions.
+
+The plugin can perform their concatenation to a hyperstack, making 3D/4D/5D montage, or browse them in [BigDataViewer](https://imagej.net/plugins/bdv/)/[BigVolumeViewer](https://github.com/UU-cellbiology/bvv-playground). 
 
 The plugin uses caching to access tif files, so it is possible to work  
 with a large number of images using relatively little memory. 
@@ -16,12 +18,25 @@ If you want to use _Explore [BVV](https://github.com/UU-cellbiology/bvv-playgrou
 you have to download and unzip to the _**jars**_ folder the latest release of [bvv-playground](https://github.com/UU-cellbiology/bvv-playground/releases).
 
 ## Main functions
+
+In all cases, the input for the plugin is a user-specified folder containing multiple tif files.  
+They should have the same number of dimensions, 
+but the size of each dimension can vary (apart from the number of channels).  
+In addition, they all should have the same bit depth.   
+
+The output is always sorted alphabetically by filename.  
+
+There are always two options to position each tif file in the final image:  
+zero (top-left) or centered.  
+
 ### UT Montage
-Creates a virtual cached montage image with a specified number of rows and columns from a set of tif files stored on a disk.
+
+Creates a virtual cached montage image with a specified number of rows and columns.
 
 ### UT Concatenate
 
-Creates a virtual concatenated hyperstack image from a set of tif files stored on a disk, concatenating them along a specified axis.
+Creates a virtual concatenated hyperstack image, concatenating them along a specified axis.
+
 ### UT Explore BDV
 
 If tif files are 3D, the plugin creates a 3D montage volume and loads it to BDV.  
